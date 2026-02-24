@@ -149,7 +149,7 @@ def handler(writer,req):
 
         return None
     elif target == '/video':
-        with open('assests/VID-20251227-WA0021.mp4','rb') as f:
+        with open('assets/VID-20251227-WA0021.mp4','rb') as f:
             video = f.read()
         headers.replace('Content-Type','video/mp4')
         headers.replace('Content-Length',str(len(video)))
